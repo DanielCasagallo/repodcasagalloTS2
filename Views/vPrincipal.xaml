@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="dcasagalloTS2.Views.vPrincipal"
+             Title="vPrincipal">
+    <VerticalStackLayout
+        Spacing="25"
+        Padding="20">
+        
+        <Label 
+            Text="Sistema de Calificaciones"
+            FontSize="24"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center"/>
+
+        <Label 
+            Text="Parcial 1"
+            FontSize="24"
+            HorizontalOptions="Center"/>
+
+        <Border Stroke="Bisque">
+            <Picker x:Name="pEstudiates" Title="Estudiantes">
+                <Picker.Items>
+                    <x:String>Daniel Casagallo</x:String>
+                    <x:String>Carolina Mora</x:String>
+                    <x:String>Esteban Lopez</x:String>
+                    <x:String>Martin Escobar</x:String>
+                    <x:String>Tatiana Gómez</x:String>
+                </Picker.Items>
+            </Picker>
+        </Border>
+
+        <Entry  x:Name="txtSeguimiento1"
+                TextColor="Black"
+                Background="Aqua"
+                Placeholder="Ingrese Nota de Seguimiento"/>
+
+        <Entry  x:Name="txtExamen1"
+                TextColor="Black"
+                Background="Aqua"
+                Placeholder="Ingrese Nota del examen"/>
+
+
+        <Label 
+            Text="Parcial 2"
+            FontSize="24"
+            HorizontalOptions="Center"/>
+
+        <Entry  x:Name="txtSeguimiento2"
+                TextColor="Black"
+                Background="Aqua"
+                Placeholder="Ingrese Nota de Seguimiento 2"/>
+
+        <Entry  x:Name="txtExamen2"
+                TextColor="Black"
+                Background="Aqua"
+                Placeholder="Ingrese Nota del examen 2"/>
+
+        <DatePicker x:Name="dpFecha" 
+            Format="MM/dd/yyyy"
+            Date="01/01/2026"/>
+
+        <Button x:Name="btnenviar"
+            Text="Enviar"
+            Clicked="btnenviar_Clicked"/>
+
+    </VerticalStackLayout>
+</ContentPage>
